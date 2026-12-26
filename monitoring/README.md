@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Tomsk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:06 UTC, Tomsk Oblast: Official Internet Portal of Legal Information (region70): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:11 UTC, Tomsk Oblast: Official Internet Portal of Legal Information (region70): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:11](checks/2026-12.md#ru-pravo-tomsk-20261226t211101z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:06](checks/2026-12.md#ru-pravo-tomsk-20261223t080634z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 05:12](checks/2026-12.md#ru-pravo-tomsk-20261223t051220z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 15:06](checks/2026-12.md#ru-pravo-tomsk-20261222t150622z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 14:06](checks/2026-12.md#ru-pravo-tomsk-20261222t140636z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-22 13:06](checks/2026-12.md#ru-pravo-tomsk-20261222t130608z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +123,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-29 06:02](checks/2026-11.md#ru-pravo-tomsk-20261129t060254z) | pravo-tomsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 06:08](checks/2026-11.md#ru-pravo-tomsk-20261128t060824z) | pravo-tomsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:56](checks/2026-11.md#ru-pravo-tomsk-20261127t055655z) | pravo-tomsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-26 06:03](checks/2026-11.md#ru-pravo-tomsk-20261126t060306z) | pravo-tomsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-25 06:40](checks/2026-11.md#ru-pravo-tomsk-20261125t064002z) | pravo-tomsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-24 14:56](checks/2026-11.md#ru-pravo-tomsk-20261124t145621z) | pravo-tomsk | 13 | 17 | 0 | 0 | 0 (0) | changes found | [4](https://github.com/lexifina/russia-tomsk-law/compare/11aa9beaaf71...a1e7f2c5a474) |
 
 ## Check it yourself
 

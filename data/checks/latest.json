@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22T15:12:28Z",
+ "generated": "2026-12-26T21:16:43Z",
  "latest": {
   "pravo-tomsk|russia/tomsk/acts": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-tomsk-20261222T150622Z",
+   "check_id": "ru-pravo-tomsk-20261226T211101Z",
    "commits": null,
    "corpus": "russia/tomsk/acts",
    "error": "RuntimeError: russia-tomsk-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-22T15:06:24Z",
+   "finished": "2026-12-26T21:11:02Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-tomsk",
-   "started": "2026-12-22T15:06:22Z",
+   "started": "2026-12-26T21:11:01Z",
    "unexplained": 0,
    "verify": null
   }
