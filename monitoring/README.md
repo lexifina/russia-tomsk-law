@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Tomsk Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:11 UTC, Tomsk Oblast: Official Internet Portal of Legal Information (region70): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:05 UTC, Tomsk Oblast: Official Internet Portal of Legal Information (region70): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:05](checks/2026-12.md#ru-pravo-tomsk-20261229t150553z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:05](checks/2026-12.md#ru-pravo-tomsk-20261229t140558z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:05](checks/2026-12.md#ru-pravo-tomsk-20261229t130548z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:08](checks/2026-12.md#ru-pravo-tomsk-20261229t120801z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:05](checks/2026-12.md#ru-pravo-tomsk-20261229t110548z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:05](checks/2026-12.md#ru-pravo-tomsk-20261229t100546z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:05](checks/2026-12.md#ru-pravo-tomsk-20261229t080543z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:12](checks/2026-12.md#ru-pravo-tomsk-20261229t051204z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:11](checks/2026-12.md#ru-pravo-tomsk-20261226t211101z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:06](checks/2026-12.md#ru-pravo-tomsk-20261223t080634z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:12](checks/2026-12.md#ru-pravo-tomsk-20261223t051220z) | pravo-tomsk | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -120,9 +128,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 06:02](checks/2026-12.md#ru-pravo-tomsk-20261202t060243z) | pravo-tomsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-01 06:14](checks/2026-12.md#ru-pravo-tomsk-20261201t061418z) | pravo-tomsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-30 06:01](checks/2026-11.md#ru-pravo-tomsk-20261130t060120z) | pravo-tomsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-29 06:02](checks/2026-11.md#ru-pravo-tomsk-20261129t060254z) | pravo-tomsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-28 06:08](checks/2026-11.md#ru-pravo-tomsk-20261128t060824z) | pravo-tomsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
-| [2026-11-27 05:56](checks/2026-11.md#ru-pravo-tomsk-20261127t055655z) | pravo-tomsk | 13 | 0 | 0 | 0 | 0 (0) | no change | — |
 
 ## Check it yourself
 
